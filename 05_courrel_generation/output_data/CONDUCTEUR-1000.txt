@@ -1,0 +1,22 @@
+Objet : Courrier de rappel à l'ordre
+
+Bonjour CONDUCTEUR-1000,
+
+Nos relevés montrent 1770 infraction(s) liée(s) à la conduite.
+Les infractions concernées sont :
+- 01/01/2026 22:43 - DEPASSEMENT VITESSE: 98 Km/h
+- 01/01/2026 22:54 - DEPASSEMENT VITESSE: 98 Km/h
+- 01/02/2026 16:11 - DEPASSEMENT VITESSE: 98 Km/h
+- 01/02/2026 16:53 - DEPASSEMENT VITESSE: 98 Km/h
+- 01/02/2026 21:49 - DEPASSEMENT VITESSE: 105 Km/h
+- 01/02/2026 22:09 - DEPASSEMENT VITESSE: 98 Km/h
+- 01/02/2026 23:19 - DEPASSEMENT VITESSE: 98 Km/h
+- 01/02/2026 23:23 - DEPASSEMENT VITESSE: 105 Km/h
+- 01/02/2026 23:25 - DEPASSEMENT VITESSE: 98 Km/h
+- 01/02/2026 23:39 - DEPASSEMENT VITESSE: 98 Km/h
+...
+
+Nous vous invitons à redoubler de vigilance afin d'adopter une conduite plus sûre.
+
+Cordialement,
+L'équipe de suivi de conduite
